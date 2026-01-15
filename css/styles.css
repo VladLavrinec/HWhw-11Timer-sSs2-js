@@ -1,0 +1,29 @@
+#box {
+    width: 100px;
+    height: 100px;
+    background: red;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.animate {
+    animation: jump 0.5s infinite;
+}
+
+@keyframes jump {
+    0% {
+        transform: translateY(0);
+        background: red;
+    }
+
+    50% {
+        transform: translateY(-30px);
+        background: orange;
+    }
+
+    100% {
+        transform: translateY(0);
+        background: red;
+    }
+}
